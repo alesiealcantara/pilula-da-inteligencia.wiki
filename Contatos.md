@@ -8,6 +8,6 @@ Google Plus: [https://plus.google.com/collection/ItvXCE](https://plus.google.com
 About.me: [https://about.me/alenisiealcantara](https://about.me/alenisiealcantara)<br/>
 Youtube: [https://www.youtube.com/watch?v=Kmc6TcsJaC8](https://www.youtube.com/watch?v=Kmc6TcsJaC8)<br/>
 Vimeo: [https://vimeo.com/219003659](https://vimeo.com/219003659)<br/>
-Github: [LINK](LINK) <br/>
-Tumblr: [LINK](LINK)<br/>
-Flickr: [LINK](LINK) <br/>
+Github: [https://github.com/alesiealcantara/pilula-da-inteligencia/wiki/Contatos](https://github.com/alesiealcantara/pilula-da-inteligencia/wiki/Contatos) <br/>
+Tumblr: [https://www.tumblr.com/blog/alealcantaraus](https://www.tumblr.com/blog/alealcantaraus)<br/>
+Flickr: [https://www.flickr.com/photos/155268324@N04/34504804640/in/dateposted-public/](https://www.flickr.com/photos/155268324@N04/34504804640/in/dateposted-public/) <br/>
